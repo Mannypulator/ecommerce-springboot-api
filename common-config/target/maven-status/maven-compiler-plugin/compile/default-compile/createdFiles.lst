@@ -1,0 +1,3 @@
+com/ecommerce/config/WebConfig.class
+com/ecommerce/config/RabbitMqConfig.class
+com/ecommerce/config/GlobalExceptionHandler.class
